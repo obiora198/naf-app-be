@@ -10,52 +10,19 @@ dotenv.config();
 
 const lodges = [
   {
-    name: "NAF Officers Mess & Suites, Abuja",
-    description:
-      "Luxurious lodge located at the heart of Abuja. Offers deluxe rooms, suites, and event halls with 24/7 security and fine dining.",
+    name: "NAF Conference Center, Abuja",
     base: "Abuja",
-    pricePerNight: 25000,
+    description: "Located in the vibrant city of Abuja, Nigeria...",
+    pricePerNight: 85000,
+    phone: "08111777407",
     images: [
-      "https://res.cloudinary.com/demo/image/upload/v1712370012/abuja-suite.jpg",
-      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=1080",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1080",
+      "https://rnryhnnzzxwrlvpnxhcs.supabase.co/storage/v1/object/public/images/naf-conf-cntr-img1.jpg",
+      "https://rnryhnnzzxwrlvpnxhcs.supabase.co/storage/v1/object/public/images/naf-conf-cntr-img3.jpg",
+      "https://rnryhnnzzxwrlvpnxhcs.supabase.co/storage/v1/object/public/images/naf-conf-cntr-img2.jpg",
     ],
-  },
-  {
-    name: "NAF Base Guest House, Lagos",
-    description:
-      "Beautiful beachfront lodge for officers and guests in Lagos. Includes gym, restaurant, and pool access.",
-    base: "Lagos",
-    pricePerNight: 20000,
-    images: [
-      "https://images.unsplash.com/photo-1551776235-dde6d4829808?q=80&w=1080",
-      "https://images.unsplash.com/photo-1505691723518-36a5ac3be353?q=80&w=1080",
-      "https://images.unsplash.com/photo-1590490350338-09c8d6c4dc2f?q=80&w=1080",
-    ],
-  },
-  {
-    name: "NAF Base Guest Lodge, Kaduna",
-    description:
-      "Serene accommodation located within the Air Force base in Kaduna. Ideal for conferences and family stays.",
-    base: "Kaduna",
-    pricePerNight: 18000,
-    images: [
-      "https://images.unsplash.com/photo-1613977257361-780b1d8d50f1?q=80&w=1080",
-      "https://images.unsplash.com/photo-1600585154515-5c04a1d71e57?q=80&w=1080",
-      "https://images.unsplash.com/photo-1613977257539-2a159b07f27b?q=80&w=1080",
-    ],
-  },
-  {
-    name: "NAF Transit Quarters, Port Harcourt",
-    description:
-      "Comfortable and secure rooms for short stays and official visits to the Port Harcourt base. Close to the Air Force Base main gate.",
-    base: "Port Harcourt",
-    pricePerNight: 15000,
-    images: [
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1080",
-      "https://images.unsplash.com/photo-1613977257545-7a98e1f6e8a1?q=80&w=1080",
-      "https://images.unsplash.com/photo-1582719478175-d4951ccef36d?q=80&w=1080",
-    ],
+    googleMapUrl:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.7320458972977!2d7.4221531750195915!3d9.088156790975555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e7539a72ca54f%3A0x64723b3648f4aae1!2sNAF%20Conference%20Centre%20and%20Suites!5e0!3m2!1sen!2sng!4v1761734203384!5m2!1sen!2sng",
+    address: "AHQ NAF Conference Centre & Suites, Kado, Abuja",
   },
 ];
 
@@ -102,7 +69,7 @@ async function seedDatabase() {
         status: "confirmed",
       },
       {
-        lodge: lodgesCreated[1]._id,
+        lodge: lodgesCreated[0]._id,
         user: createdUsers[2]._id,
         checkIn: new Date("2025-11-02"),
         checkOut: new Date("2025-11-04"),
